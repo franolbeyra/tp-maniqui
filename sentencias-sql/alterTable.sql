@@ -10,3 +10,10 @@ ADD COLUMN Talle ENUM('Mediano', 'Largo', 'Corto', 'Pequeño') AFTER Fecha_Fabri
 
 ALTER TABLE Ensamblaje 
 ADD COLUMN Fecha_Ensamblaje DATE AFTER Cantidad_Usada;
+
+ALTER TABLE Ensamblaje 
+ADD COLUMN Fecha_Ensamblaje DATE AFTER Cantidad_Usada;
+
+
+ALTER TABLE Pieza MODIFY COLUMN Lado ENUM('Derecha', 'Izquierda', 'Centro') DEFAULT 'Centro';
+ALTER TABLE Pieza MODIFY COLUMN Talle enum ('M', 'L', 'XL') DEFAULT 'M';
